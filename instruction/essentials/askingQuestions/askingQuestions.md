@@ -5,18 +5,18 @@
 ## Getting help
 
 - [Discord](https://discord.com) ([Invite](https://discord.gg/d6Q5RsxHXz))
-- [TA Office](https://docs.google.com/spreadsheets/d/1g1AMtgvyfSwMgp85QcwHuy0mVR-nN3bIGI6XNEJWB1U) (1156 TMCB)
-- [Dr. Clement](https://cs.byu.edu/department/directories/faculty-directory/mark-clement/)
-- [John Christiansen](https://discord.com)
+- [TA Office](https://docs.google.com/spreadsheets/d/1g1AMtgvyfSwMgp85QcwHuy0mVR-nN3bIGI6XNEJWB1U) (1156 TMCB) - **[TA Schedule](https://docs.google.com/spreadsheets/d/1g1AMtgvyfSwMgp85QcwHuy0mVR-nN3bIGI6XNEJWB1U/edit?gid=0#gid=0)**
+- [Professor Jensen](https://cs.byu.edu/department/directories/faculty-directory/lee-jensen/) - Office hours through [Calendly](https://calendly.com/lee-cs/30min)
 <!--
 - [Dr. Ventura](https://cs.byu.edu/department/directories/faculty-directory/dan-ventura/)
 - [Dr. Clement](https://cs.byu.edu/department/directories/faculty-directory/mark-clement/)
 - [Professor Jensen](https://cs.byu.edu/department/directories/faculty-directory/lee-jensen/) - Office hours through [Calendly](https://calendly.com/lee-cs/30min)
+- [John Christiansen](https://discord.com)
   -->
 
 | Who        | How                 | Where                  | When                            |
 | ---------- | ------------------- | ---------------------- | ------------------------------- |
-| TA         | Online or in person | Discord, TA Office     | [TA Schedule](https://docs.google.com/spreadsheets/d/1g1AMtgvyfSwMgp85QcwHuy0mVR-nN3bIGI6XNEJWB1U/edit?gid=0#gid=0)|
+| TA         | Online or in person | Discord, TA Office (1156 TMCB)     | **[TA Schedule](https://docs.google.com/spreadsheets/d/1g1AMtgvyfSwMgp85QcwHuy0mVR-nN3bIGI6XNEJWB1U/edit?gid=0#gid=0)**|
 | Instructor | Online or in person | Discord, Class, Office | Office Hours, Class Times       |
 | Peers      | Online or in person | Discord, Class         | Depends on how friendly you are |
 
