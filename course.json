@@ -157,17 +157,6 @@
           "state": "published"
         },
         {
-          "title": "Partnering with AI",
-          "type": "instruction",
-          "path": "instruction/partnering-with-ai/partnering-with-ai.md",
-          "id": "96e3a6d4-8b60-4cdb-9f2c-aedaa2cb8a15",
-          "state": "published",
-          "interactions": [
-            "2b2f6f12-7443-4269-a90f-9e88cd7b25b0"
-          ],
-          "description": "Explain why you want to use AI to build web apps, how to get a copilot educational license, and how to use copilot to build a web app interactively in vscode"
-        },
-        {
           "title": "Git",
           "path": "instruction/essentials/git/git.md",
           "id": "de621ad4-595f-4347-b852-b9b88981813f",
@@ -210,6 +199,17 @@
           "externalRefs": {
             "canvasAssignmentId": 1462250
           }
+        },
+        {
+          "title": "Partnering with AI",
+          "type": "instruction",
+          "path": "instruction/partnering-with-ai/partnering-with-ai.md",
+          "id": "96e3a6d4-8b60-4cdb-9f2c-aedaa2cb8a15",
+          "state": "published",
+          "interactions": [
+            "2b2f6f12-7443-4269-a90f-9e88cd7b25b0"
+          ],
+          "description": "Explain why you want to use AI to build web apps, how to get a copilot educational license, and how to use copilot to build a web app interactively in vscode"
         },
         {
           "title": "The Console",
