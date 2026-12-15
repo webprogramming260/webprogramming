@@ -1470,6 +1470,14 @@
             "c979acf0-1bec-47a5-8660-5f49e74de47f"
           ],
           "description": ""
+        },
+        {
+          "title": "Job Interview",
+          "type": "interview",
+          "points": 85,
+          "path": "instruction/job-interview/job-interview.md",
+          "id": "898c0a71-d245-457c-9376-918be7aabff1",
+          "description": ""
         }
       ]
     }
