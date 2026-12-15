@@ -7,6 +7,8 @@ In this instruction, we will explore the strategic advantages of using AI in you
 
 ## Why Use AI to Build Web Apps?
 
+![aiAdvantages.jpg](aiAdvantages.jpg)
+
 Modern web development involves a massive ecosystem of languages (HTML, CSS, JavaScript), frameworks, and cloud services. For a beginner, the sheer volume of syntax and configuration can be overwhelming. AI tools like GitHub Copilot serve as an "always-on" mentor that understands the context of your project.
 
 Using AI provides several distinct advantages:
@@ -19,7 +21,7 @@ Using AI provides several distinct advantages:
 
 ## AI Usage Policy
 
-Before we begin discussing how to use AI to build a web application, let's review the course policy on what is acceptable use for AI as defined in the [Syllabus](/course/05cf2876-16ce-4db0-864e-caa5d05200ad/topic/2a2c0a38-93b4-4e6c-987f-630bf4fc9a2c).
+Before we begin discussing how to use AI to build a web application, let's review the course policy on what is acceptable use for AI as defined in the [Syllabus](../syllabus/syllabus.md) and the BYU CS department's [AI Policy](https://cs.byu.edu/department/ai-policy/).
 
 **Level**: `Partner`
 
@@ -52,18 +54,7 @@ The goal is to use AI to maximize your value, not to replace it. Think of AI as 
 
 To succeed, you must maintain a constant feedback loop with the AI. You should never "blindly" accept a suggestion. Instead, follow this iterative process:
 
-```mermaid
-graph TD
-    A[Define the Problem] --> B[Draft a Prompt]
-    B --> C[Review AI Suggestion]
-    C --> D{Do I understand this?}
-    D -- No --> E[Ask AI to Explain/Break it down]
-    E --> C
-    D -- Yes --> F[Implement and Test]
-    F --> G[Refine and Optimize]
-    
-    classDef default fill:#ffffff,stroke:#000000,color:#000000,stroke-width:1px;
-```
+![aiUsageProcess.jpg](aiUsageProcess.jpg)
 
 ### Prompting for Understanding vs. Prompting for Completion
 
@@ -86,6 +77,12 @@ According to our AI policy, you must be able to explain every line of code you s
 *   **Allowed:** Iterative co-development and debugging assistance.
 *   **Required:** Total comprehension of the final product.
 *   **Risk:** If you are asked to explain a portion of your code during a review and cannot do so, you may fail the assignment or the class.
+
+
+```masteryls
+{"id":"f090ac47-a295-4cc9-9825-7faa387a32ce", "title":"Prompting", "type":"essay", "gradingCriteria":"- Asks AI to walk through the process of creating the code\n- Asks AI to explain difficult concepts\n- Asks AI to provide a simple, annotated, solution" }
+You are trying to implement a client side WebSocket connection. Write an AI prompt that helps you understand the theory and practice, while using AI to learn as well as create the resulting code.
+```
 
 
 ```masteryls
