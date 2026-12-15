@@ -207,6 +207,7 @@
           "id": "96e3a6d4-8b60-4cdb-9f2c-aedaa2cb8a15",
           "state": "published",
           "interactions": [
+            "f090ac47-a295-4cc9-9825-7faa387a32ce",
             "2b2f6f12-7443-4269-a90f-9e88cd7b25b0"
           ],
           "description": "Explain why you want to use AI to build web apps, how to get a copilot educational license, and how to use copilot to build a web app interactively in vscode"
@@ -1477,6 +1478,7 @@
           "points": 85,
           "path": "instruction/job-interview/job-interview.md",
           "id": "898c0a71-d245-457c-9376-918be7aabff1",
+          "state": "published",
           "description": ""
         }
       ]
