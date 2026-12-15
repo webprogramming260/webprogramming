@@ -60,7 +60,12 @@ A more appropriate Simon startup would enable the ability to allow multiple play
 
 ![Simon](simonPlay.gif)
 
-### Voter
+### GBoy
+
+<video controls width="100%">
+  <source src="gboy.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
 
 The [voting application](https://startup.cs260.click) allows multiple users to vote on their favorite startup application in realtime.
 
