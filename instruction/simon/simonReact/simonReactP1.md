@@ -1,7 +1,5 @@
 # Simon React Phase 1: Routing
 
-<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vRk_0mViiT8YafpyaL1m4siAl2ilUoGpd14ZU0VrexiSHn1UpXIijSe3aPXUCWzlWpiDX-5FrCLj0dz/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="960" height="569" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
-
 ---
 
 ![Simon](../simon.png)

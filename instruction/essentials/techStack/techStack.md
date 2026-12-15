@@ -1,7 +1,5 @@
 # Technology stack
 
-<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vTpufGYYRU_u3bw1WVaaWK1qdIW1bHITmcpZM9t7Qo8k6ZL0X2Ey7dHEj6Ry3IDxBy-SapRJdS5cSPu/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="900" height="540" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
-
 The collection of technologies that you use to create or deliver your web application is called a _technology stack_. It is a stack because they usually layer one on top of each other. Generally at the top of the stack is your web framework. This includes possibilities such as Angular, React, Vue, or Svelte. The web framework then communicates with one or more web services to provide authentication, business, data, and persistent storage. The web service then uses backend services such as caching, database, logging, and monitoring.
 
 Here is what our stack looks like: React for the web framework, talking to Caddy as the web server hosted on AWS, running web services with Node.js, and MongoDB as the database hosted on MongoDB Atlas.

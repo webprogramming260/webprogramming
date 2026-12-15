@@ -1,7 +1,5 @@
 # WebSocket
 
-<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vQcgglX5RnK8G9gp9fkiUluBR5J3zx4phXHh3qCEkDqDY84ofcoI_HfmxVqNFl9p6yeiZXmTQofKWvJ/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="900" height="540" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
-
 ---
 
 ![webSocket](webServicesWebSocketsLogo.png)

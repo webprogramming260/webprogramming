@@ -1,7 +1,5 @@
 # Data services
 
-<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vS0tVQvGq1TOVkwKlB3IdfftppmDPJ4mO4GXozQjradxxzjZocRC4y5fq9pefgYf09R2yaf0Fq68h-P/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="900" height="540" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
-
 ---
 
 - [🎥 MongoDB Atlas setup](https://youtu.be/f75muk9W-Jc)

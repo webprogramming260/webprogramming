@@ -1,7 +1,5 @@
 # Reactivity
 
-<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vQ8uif3GMY_bhZ2JhQqTEyqnEoBNAazAwMx0IAR7ymrl2CkavxtLQwONnpoA-WhC4BLb2bUbu7-aq4a/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="900" height="540" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
-
 ---
 
 - [🎥 Reactivity tutorial video](https://youtu.be/xmH_DJF7kOQ)

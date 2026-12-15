@@ -1,7 +1,5 @@
 # TypeScript
 
-<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vQjfNA1aBzahkir-nBsWZTN7Dg5EcgKfZTE8pY9bZKQrmTBmCCNpRtYT9HUNLb1sdFEjNHDBGRRQVT0/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="900" height="540" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
-
 ---
 
 📖 **Deeper dive reading**: [Typescript in 5 minutes](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html)
