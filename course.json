@@ -168,17 +168,6 @@
           "description": "Explain why you want to use AI to build web apps, how to get a copilot educational license, and how to use copilot to build a web app interactively in vscode"
         },
         {
-          "title": "The Console",
-          "type": "instruction",
-          "path": "instruction/essentials/console/console.md",
-          "id": "2824abc8-ef18-443d-8cb2-744bcc4102ba",
-          "state": "published",
-          "interactions": [
-            "17b331a2-c57e-4959-8b12-f9ea064e208b"
-          ],
-          "description": ""
-        },
-        {
           "title": "Git",
           "path": "instruction/essentials/git/git.md",
           "id": "de621ad4-595f-4347-b852-b9b88981813f",
@@ -221,6 +210,17 @@
           "externalRefs": {
             "canvasAssignmentId": 1462250
           }
+        },
+        {
+          "title": "The Console",
+          "type": "instruction",
+          "path": "instruction/essentials/console/console.md",
+          "id": "2824abc8-ef18-443d-8cb2-744bcc4102ba",
+          "state": "published",
+          "interactions": [
+            "17b331a2-c57e-4959-8b12-f9ea064e208b"
+          ],
+          "description": ""
         },
         {
           "title": "Discord",
