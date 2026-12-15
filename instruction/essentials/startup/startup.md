@@ -54,85 +54,47 @@ Demonstrating the technology in a creative way is more important than complexity
 
 ### Simon
 
-The [Simon](https://simon.cs260.click) demonstration application provides an example of the **minimal level complexity** that you should be working towards. Each of the course technologies are demonstrated in about 100 lines of [code](https://github.com/webprogramming260/simon-react#readme).
+The [Simon](https://simon.cs260.click) demonstration application provides an example of using all the required technologies, but doesn't meet the **minimal level complexity** necessary for an AI partnered application.
 
-A more appropriate Simon startup would enable the ability to allow multiple players.
+A more appropriate Simon startup might include:
+
+* Multiple players using WebSocket
+* An AI player opponent option
+* An AI coaching option as you play
+* Tournament mode with registration and bracketing
 
 ![Simon](simonPlay.gif)
 
 ### GBoy
 
-<video controls width="100%">
+The Giant Book of Yum demonstrates a respectable level of completed for an AI partnered application.
+
+Functionality:
+* Proper HTML usage
+* Clean responsive design
+* New recipe creation
+* Import recipe from image (3rd party AI calls)
+* Bulk recipe import from PDF (3rd party AI calls)
+* Search recipes using backend database storage
+* Login with OTP (alternative to managing passwords)
+* Device APIs for reading and navigating recipes
+* Star ratings with WebSocket notifications
+
+
+<video controls width="40%">
   <source src="gboy.mp4" type="video/mp4">
   Your browser does not support the video tag.
 </video>
-
-The [voting application](https://startup.cs260.click) allows multiple users to vote on their favorite startup application in realtime.
-
-This is also a fairly simplistic application. An acceptable application would provide a voting graph over time, save voting snapshots, and predict outcomes.
-
-![Voter startup](startupExampleVoter.gif)
-
-### Thesaurdle
-
-Thesaurdle enables players to start with one word and work towards a goal word by traversing synonyms.
-
-![Thesaurdle](thesaurdle.gif)
-
-> BJ Foutz & Jared Black
-
-
-### Virtual Friend
-
-Come hang out with all of your friends in a virtual room.
-
-As you can see this application has some visual problems when rendered on different screen sizes. An acceptable applicaiton would not have these problems.
-
-![Virtual Friend](startupVirtualFriend.gif)
-
-> Hugh Takara
-
-### Christofori's Cafe
-
-Create a music room where you can play piano and chat with your friends.
-
-To be acceptable this application would use AI to generate songs, record and playback songs.
-
-![Cristofori's Cafe](startupCristoforisCafe.gif)
-
-> Diego Blaylock
-
-### Musicards
-
-Learn how to quickly read notes. Compete for the high score.
-
-To be acceptable this application would have an audible note testing ability in addition to the visual testing. It would also have the ability to test yourself against friends.
-
-![Misicards](startupMusicards.gif)
-
-> Merica Rowley
-
-### Infinisweeper
-
-Play an infinite game of mine sweeper with all of your friends.
-
-This application meets the complexity expectation.
-
-![Infinisweeper](startupInfinisweeper.gif)
-
-> Abby Reynolds
 
 ## Common mistakes
 
 Here are some common mistakes that will slow down the development of your startup.
 
 1. **Not putting in consistent effort**. The technology deliverables build on each other. If you get behind, it becomes increasingly difficult to deliver the final product. Rather than cramming your effort into the night before the deliverable is due, set aside a specific time each day to research and add to your startup. Doing this will result in a better application, and make the process much more satisfying.
-1. **Too many UI pieces**. Resist the urge to create lots of user inputs and components when one input or component will demonstrate the functionality. Unnecessary complexity kills in software development. This is true for both the amount of effort it takes to implement and enhance, as well as the poor user experience it creates.
-1. **Getting stuck on doing something a specific way**. There are common patterns for doing things in web applications that have been refined over decades of experience. If you find yourself hitting a brick wall because you can't get something to work the way you have designed, then it might be because it goes against the way things are normally done. Instead, look for inspiration in how popular frameworks solve a problem, and leverage the examples and code that they provide. Common examples of this mistake include writing your own navigation bar, or creating an interactive game by moving HTML elements around pixel by pixel.
-1. **Focusing too much on the UI**. In many ways it is the functionality that matters. Make sure that the application does something interesting and utilizes all the required technologies first. You can always make it look nicer once you have made it work.
-1. **Implementing too many features**. Focus on delivering a core feature really well. Once you have completely built out that functionality, then you can add additional features. A common mistake is to start building lots of features at the start, and then not complete any of them. For example, if you are writing a stock trading application, then make sure you can display stocks and save your favorites, before you start designing the ability to see your friend's picks, chat about the market, display historical charts, or use AI to predict the future.
+1. **Misusing AI**. While AI is a powerful partner, it is not a replacement for your own understanding. Using low-quality prompts or blindly copy-pasting code without understanding what it actually does will make it nearly impossible to debug or extend your application later. Use AI to learn and accelerate, but remain the master of your codebase.
+1. **Neglecting incremental development**. A common pitfall is writing massive amounts of code before testing any of it. This makes it extremely difficult to isolate errors. Instead, add functionality in small increments and verify its correctness at each step before moving on to the next feature.
+1. **Lacking foundational knowledge**. Attempting to use high-level frameworks or complex services without first understanding the underlying technology (like basic JavaScript or HTTP) will lead to significant frustration. Take the time to learn the core concepts before you attempt to automate or abstract them.
 1. **Forgetting that programming is an art**. Building a web application is a creative expression of who you are, what you know, and the vision you have. Don't get frustrated because you cannot immediately realize your potential. That will take time and effort. Just remember that as you develop your skills, it will become increasingly satisfying to see what amazing things you can build and what a positive impact you can make for so many people. God has given you specific talents, and as you develop them, you are going to do great things for good with them.
-
 
 ## Brainstorming
 
