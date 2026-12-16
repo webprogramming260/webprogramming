@@ -20,27 +20,14 @@ Codex-driven agents operate on a loop of observation and action. When you provid
 3. **Proposes and Executes Changes**: It writes code to files or runs commands like `npm install` to manage your environment.
 4. **Validates**: It can run your build scripts or test suites to ensure the changes didn't break the application.
 
-```mermaid
-%%{init: { 'theme': 'neutral', 'themeVariables': { 'mainBkg': '#ffffff', 'lineColor': '#000000', 'primaryTextColor': '#000000', 'actorBorder': '#000000', 'participantBorder': '#000000', 'noteBorderColor': '#000000' } }}%%
-sequenceDiagram
-    participant User
-    participant CLI as Codex CLI
-    participant FS as Filesystem/Shell
-    User->>CLI: "Add a Login component"
-    CLI->>FS: List files and read main.jsx
-    FS-->>CLI: File contents
-    CLI->>FS: Create Login.jsx & update routes
-    CLI->>FS: Run npm run build
-    FS-->>CLI: Build successful
-    CLI-->>User: "Login component added and verified."
-```
-
 ### Creating a Web Application with Vite
 
 Using a CLI tool to bootstrap a project is often faster than following manual setup guides. When using an OpenAI-powered CLI, you can combine the project initialization with specific architectural requirements.
 
 To create a new application using Vite, you might enter a command like:
 `openai-cli "Create a new Vite project named 'weather-app' using React and TypeScript. Add Lucide icons and install Vitest for testing."`
+
+![codexCli.png](codexCli.png)
 
 The CLI will:
 1. Run `npm create vite@latest`.
@@ -50,12 +37,41 @@ The CLI will:
 
 This removes the cognitive load of remembering specific flags or configuration syntax, allowing you to focus on the application logic.
 
+You can continue to manipulate the code with further commands. For example, you can ask Codex to launch the program in chrome. This will ask for permission to allow Codex to access and control chrome.
+
+```sh
+Open the app in chrome
+```
+
+Now you can use Codex to modify the app to show a basic weather app
+
+```sh
+modify the app to remove the placeholder vite application and replace it with a demo "weather" app
+```
+
+![weatherDemo.png](weatherDemo.png)
+
+You can then instruct Codex to do tasks that would require the app to be rendered in the browser.
+
+```txt
+› look at the app rendered in chrome and determine if the layout is responsive
+
+ ▸ Worked for 18s • 16:26
+
+• The desktop layout is aligned and fits without horizontal scrolling. Some forecast labels and secondary text are small and faint, even at 100% zoom.
+ 
+At a phone-sized effective width of about 340 CSS pixels, the layout breaks. The header overflows, the °F/°C toggle moves offscreen, and the city name is truncated. The narrow layout needs a fix before it’s ready for mobile.
+```
+
 ### Adding Features to Existing Applications
 
 The true power of an agentic CLI is seen when modifying existing codebases. Because the CLI can read your entire project, it understands how different components interact.
 
 Suppose you have an existing Simon game application and you want to add a high-score feature that persists in `localStorage`. You could prompt the CLI:
-`"Analyze my current game logic in Game.jsx and add a high-score system. The high score should persist in local storage and display at the top of the screen. Style it to match the existing CSS."`
+
+```txt
+Analyze my current game logic in Game.jsx and add a high-score system. The high score should persist in local storage and display at the top of the screen. Style it to match the existing CSS.
+```
 
 The AI will:
 1. Read `Game.jsx` to find the state where the score is managed.
@@ -87,4 +103,3 @@ Using agentic CLIs driven by OpenAI's Codex and newer models represents the next
 ### External Resources
 *   [Vite Documentation](https://vitejs.dev/guide/)
 *   [OpenAI API Reference](https://platform.openai.com/docs/api-reference)
-*   [GitHub Copilot CLI Overview](https://github.com/features/copilot)
