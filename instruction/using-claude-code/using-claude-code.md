@@ -77,7 +77,7 @@ Claude will:
 5.  Test the build to ensure no syntax errors were introduced.
 
 
-### The Claude Chrome Extension
+## The Claude Chrome Extension
 
 ![claudeChromeExtension.png](claudeChromeExtension.png)
 
