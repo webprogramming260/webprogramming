@@ -8,16 +8,7 @@ GitHub Copilot is powered by large language models (LLMs) trained on billions of
 
 The following diagram illustrates how Copilot processes your request to generate a suggestion:
 
-```mermaid
-%%{init: { 'theme': 'neutral', 'themeVariables': { 'mainBkg': '#ffffff', 'lineColor': '#000000', 'primaryTextColor': '#000000', 'actorBorder': '#000000', 'participantBorder': '#000000', 'noteBorderColor': '#000000' } }}%%
-flowchart TD
-    A[Your Code & Comments] --> B[VS Code Extension]
-    B --> C[Context Gathering: Open Tabs & File Path]
-    C --> D[Copilot Service / LLM]
-    D --> E[Probabilistic Code Generation]
-    E --> F[Suggestion in Ghost Text]
-    F --> G[Developer Acceptance/Rejection]
-```
+![copilotFlow.jpg](copilotFlow.jpg)
 
 When you type, the extension sends a "prompt" to the Copilot service. This prompt includes not just the line you are on, but also relevant snippets from other open files in your editor. This allows Copilot to understand your naming conventions, the libraries you are using (like React or Vue), and the overall structure of your project.
 
