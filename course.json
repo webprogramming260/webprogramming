@@ -119,17 +119,6 @@
           "description": ""
         },
         {
-          "title": "AWS account",
-          "type": "instruction",
-          "path": "instruction/essentials/awsAccount/awsAccount.md",
-          "id": "3c862f0a-66ef-4478-8fd3-a3a4293f1197",
-          "state": "published",
-          "interactions": [
-            "95f8915a-4870-461b-8c54-711a5b44ebf8"
-          ],
-          "description": ""
-        },
-        {
           "title": "Startup application",
           "path": "instruction/essentials/startup/startup.md",
           "id": "5d60f39a-7825-4f87-99e2-66760c91b945",
@@ -197,6 +186,17 @@
           "id": "6c7a170d-111c-402c-b017-2c107b68d28b",
           "state": "published",
           "description": "Discuss the functionality provided with Claude Code CLI for using AI. Discuss how Claude Code CLI works, tips for success, and examples of creating a web application using Vite, as well as adding features to an existing application."
+        },
+        {
+          "title": "AWS account",
+          "type": "instruction",
+          "path": "instruction/essentials/awsAccount/awsAccount.md",
+          "id": "3c862f0a-66ef-4478-8fd3-a3a4293f1197",
+          "state": "published",
+          "interactions": [
+            "95f8915a-4870-461b-8c54-711a5b44ebf8"
+          ],
+          "description": ""
         },
         {
           "title": "The Console",
