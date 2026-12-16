@@ -210,6 +210,13 @@
           "description": "Explain why you want to use AI to build web apps, how to get a copilot educational license, and how to use copilot to build a web app interactively in vscode"
         },
         {
+          "title": "Using Co-pilot",
+          "type": "instruction",
+          "path": "instruction/using-co-pilot/using-co-pilot.md",
+          "id": "0258c50b-d93c-49a6-adbb-7a12e95639fc",
+          "description": "Discuss the functionality provided in Visual Studio Code for using AI with Co-pilot. Discuss how co-pilot works, tips for success, and examples of creating a web application using Vite, as well as adding features to an existing application."
+        },
+        {
           "title": "The Console",
           "type": "instruction",
           "path": "instruction/essentials/console/console.md",
@@ -254,13 +261,6 @@
           "interactions": [
             "eecac632-b04b-49a9-a0b6-3c3961cb3e58"
           ]
-        },
-        {
-          "title": "Using Co-pilot",
-          "type": "instruction",
-          "path": "instruction/using-co-pilot/using-co-pilot.md",
-          "id": "0258c50b-d93c-49a6-adbb-7a12e95639fc",
-          "description": "Discuss the functionality provided in Visual Studio Code for using AI with Co-pilot. Discuss how co-pilot works, tips for success, and examples of creating a web application using Vite, as well as adding features to an existing application."
         }
       ]
     },
