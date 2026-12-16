@@ -194,6 +194,13 @@
           "description": "Discuss the functionality provided with Claude Code CLI for using AI. Discuss how Claude Code CLI works, tips for success, and examples of creating a web application using Vite, as well as adding features to an existing application."
         },
         {
+          "title": "Using Codex",
+          "type": "instruction",
+          "path": "instruction/using-codex/using-codex.md",
+          "id": "0adea7f7-ab2f-4702-8c1b-595baf7103f1",
+          "description": "Discuss the functionality provided with OpenAI's Codex CLI for using AI. Discuss how Claude Code CLI works, tips for success, and examples of creating a web application using Vite, as well as adding features to an existing application."
+        },
+        {
           "title": "AWS account",
           "type": "instruction",
           "path": "instruction/essentials/awsAccount/awsAccount.md",
@@ -284,13 +291,6 @@
           "interactions": [
             "eecac632-b04b-49a9-a0b6-3c3961cb3e58"
           ]
-        },
-        {
-          "title": "Using Codex",
-          "type": "instruction",
-          "path": "instruction/using-codex/using-codex.md",
-          "id": "0adea7f7-ab2f-4702-8c1b-595baf7103f1",
-          "description": "Discuss the functionality provided with OpenAI's Codex CLI for using AI. Discuss how Claude Code CLI works, tips for success, and examples of creating a web application using Vite, as well as adding features to an existing application."
         }
       ]
     },
