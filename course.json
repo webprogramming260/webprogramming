@@ -1,6 +1,10 @@
 {
   "title": "CS 260 Web Programming",
   "links": {},
+  "externalRefs": {
+    "canvasCourseId": "37472",
+    "canvasScheduleFileId": "e73ee127-0c0b-4147-88c4-3d45ad2e3fbb"
+  },
   "schedule": {
     "id": "7db53081-d129-4698-8e24-8d449cfc9f3f",
     "files": [
@@ -43,6 +47,9 @@
   "modules": [
     {
       "title": "Course info",
+      "externalRefs": {
+        "canvasModuleId": 444038
+      },
       "topics": [
         {
           "title": "Home",
@@ -51,7 +58,10 @@
           "state": "published",
           "interactions": [
             "ef2f9d20-99b5-4adc-ab98-3a6536234103"
-          ]
+          ],
+          "externalRefs": {
+            "canvasPageId": 1765796
+          }
         },
         {
           "title": "Syllabus",
@@ -92,6 +102,9 @@
     },
     {
       "title": "Development essentials",
+      "externalRefs": {
+        "canvasModuleId": 444039
+      },
       "topics": [
         {
           "title": "Course Introduction",
@@ -178,7 +191,10 @@
           "interactions": [
             "6134acb2-3190-49b2-a22f-c31c1d9b51c2"
           ],
-          "description": ""
+          "description": "",
+          "externalRefs": {
+            "canvasAssignmentId": 1563444
+          }
         },
         {
           "title": "Partnering with AI",
@@ -242,6 +258,9 @@
     },
     {
       "title": "Web server setup",
+      "externalRefs": {
+        "canvasModuleId": 444040
+      },
       "topics": [
         {
           "title": "Technology stack",
@@ -320,12 +339,18 @@
           "interactions": [
             "6edadab4-91ee-46f0-952e-469f42dc841e"
           ],
-          "description": ""
+          "description": "",
+          "externalRefs": {
+            "canvasAssignmentId": 1563445
+          }
         }
       ]
     },
     {
       "title": "HTML",
+      "externalRefs": {
+        "canvasModuleId": 444041
+      },
       "topics": [
         {
           "title": "HTML introduction",
@@ -410,12 +435,18 @@
           "interactions": [
             "6c137756-4306-431c-bec8-bc44706cff71"
           ],
-          "description": ""
+          "description": "",
+          "externalRefs": {
+            "canvasAssignmentId": 1563446
+          }
         }
       ]
     },
     {
       "title": "CSS",
+      "externalRefs": {
+        "canvasModuleId": 444042
+      },
       "topics": [
         {
           "title": "CSS introduction",
@@ -569,12 +600,18 @@
           "interactions": [
             "b249b114-0510-4280-bd69-06e557e7bbd4"
           ],
-          "description": ""
+          "description": "",
+          "externalRefs": {
+            "canvasAssignmentId": 1563447
+          }
         }
       ]
     },
     {
       "title": "JavaScript & Web frameworks",
+      "externalRefs": {
+        "canvasModuleId": 444043
+      },
       "topics": [
         {
           "title": "JavaScript introduction",
@@ -706,7 +743,10 @@
             "b6e9b25c-9338-43dc-af83-3801ef95c8f9",
             "8a3b15ea-b4cf-4a2c-a151-3e2c8c27ecd5"
           ],
-          "description": ""
+          "description": "",
+          "externalRefs": {
+            "canvasAssignmentId": 1563448
+          }
         },
         {
           "title": "JavaScript Console",
@@ -841,7 +881,10 @@
           "interactions": [
             "fe301f80-87fe-4afd-86af-492a6de0167f"
           ],
-          "description": ""
+          "description": "",
+          "externalRefs": {
+            "canvasAssignmentId": 1563449
+          }
         },
         {
           "title": "Promises",
@@ -933,6 +976,9 @@
     },
     {
       "title": "HTTP service",
+      "externalRefs": {
+        "canvasModuleId": 444044
+      },
       "topics": [
         {
           "title": "Web servers",
@@ -1115,12 +1161,18 @@
           "interactions": [
             "ba062a75-fe02-4b7f-9e05-326a8532fcc6"
           ],
-          "description": ""
+          "description": "",
+          "externalRefs": {
+            "canvasAssignmentId": 1563450
+          }
         }
       ]
     },
     {
       "title": "Data and authentication services",
+      "externalRefs": {
+        "canvasModuleId": 444045
+      },
       "topics": [
         {
           "title": "Deployment",
@@ -1186,7 +1238,10 @@
           "interactions": [
             "90f3f025-d33e-4972-a341-57e3ebcb8991"
           ],
-          "description": ""
+          "description": "",
+          "externalRefs": {
+            "canvasAssignmentId": 1563451
+          }
         },
         {
           "title": "Backend testing",
@@ -1211,6 +1266,9 @@
     },
     {
       "title": "WebSocket",
+      "externalRefs": {
+        "canvasModuleId": 444046
+      },
       "topics": [
         {
           "title": "WebSocket",
@@ -1266,7 +1324,10 @@
           "interactions": [
             "ecdf0aea-adc2-49b2-a624-f8649aaf165f"
           ],
-          "description": ""
+          "description": "",
+          "externalRefs": {
+            "canvasAssignmentId": 1563452
+          }
         }
       ]
     },
@@ -1315,6 +1376,9 @@
     },
     {
       "title": "Assorted topics",
+      "externalRefs": {
+        "canvasModuleId": 444047
+      },
       "topics": [
         {
           "title": "TypeScript",
@@ -1382,7 +1446,10 @@
           "interactions": [
             "ad1c7f8d-ce04-40de-9412-f092b40bcffa"
           ],
-          "description": ""
+          "description": "",
+          "externalRefs": {
+            "canvasAssignmentId": 1563453
+          }
         },
         {
           "title": "Simon PWA",
@@ -1408,7 +1475,10 @@
           "path": "instruction/job-interview/job-interview.md",
           "id": "898c0a71-d245-457c-9376-918be7aabff1",
           "state": "published",
-          "description": ""
+          "description": "",
+          "externalRefs": {
+            "canvasAssignmentId": 1563454
+          }
         }
       ]
     }
