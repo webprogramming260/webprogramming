@@ -114,11 +114,11 @@ To get the most out of Claude Code, consider these strategies:
 
 ## Common Challenges and Solutions
 
-| Challenge | Solution |
-| :--- | :--- |
-| **Over-editing:**<br/> Claude may refactor more than requested. | Use a `.claudignore` file (similar to `.gitignore`) to prevent the agent from reading or modifying sensitive files or large directories like `node_modules`. |
-| **Token Limits and Cost:**<br/> Large projects consume tokens quickly, increasing API costs. | Keep components small and modular to ensure the AI only ingests relevant logic rather than thousands of lines of unrelated code. |
-| **Command Hallucinations:**<br/> Claude might attempt terminal commands that are incompatible with your specific Operating System. | Claude usually self-corrects when it sees terminal errors, but you can also explicitly specify your OS (e.g., "I am on Windows, use PowerShell"). |
+| Challenge | Description | Solution |
+| :--- | :--- | :--- |
+| **Over-editing** | Claude may refactor more than requested. | Use a `.claudignore` file (similar to `.gitignore`) to prevent the agent from reading or modifying sensitive files or large directories like `node_modules`. |
+| **Token Limits and Cost** | Large projects consume tokens quickly, increasing API costs. | Keep components small and modular to ensure the AI only ingests relevant logic rather than thousands of lines of unrelated code. |
+| **Command Hallucinations** | Claude might attempt terminal commands that are incompatible with your specific Operating System. | Claude usually self-corrects when it sees terminal errors, but you can also explicitly specify your OS (e.g., "I am on Windows, use PowerShell"). |
 
 ## Summary
 
