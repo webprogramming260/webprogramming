@@ -2,6 +2,8 @@
 
 While tools like GitHub Copilot provide AI assistance directly within your text editor, **Claude Code** represents a shift toward agentic AI workflows. Claude Code is a command-line interface (CLI) tool developed by Anthropic that allows an AI agent to interact directly with your local development environment. Unlike a standard chatbot, it can see your file structure, read code, execute terminal commands, and perform complex refactoring tasks across multiple files autonomously.
 
+![claudeCode.png](claudeCode.png)
+
 For a university student, Claude Code is particularly powerful because it bridges the gap between high-level architectural ideas and the granular execution of terminal commands and file management. It acts less like an editor tool and more like a peer developer sitting at your keyboard.
 
 ## How Claude Code Works
@@ -14,25 +16,7 @@ The core of its functionality lies in "tool use." When you give Claude a prompt,
 2.  **Terminal Tools:** Running compilers, linters, or test suites to verify that the code it wrote actually works.
 3.  **Search Tools:** Using `grep` or similar patterns to find usages of functions across a large codebase.
 
-```mermaid
-%%{init: { 'theme': 'neutral', 'themeVariables': { 'mainBkg': '#ffffff', 'lineColor': '#000000', 'primaryTextColor': '#000000', 'actorBorder': '#000000', 'participantBorder': '#000000', 'noteBorderColor': '#000000' } }}%%
-sequenceDiagram
-    participant User
-    participant CLI as Claude Code CLI
-    participant LLM as Claude 3.5 Sonnet
-    participant OS as File System / Terminal
-
-    User->>CLI: "Add a login form to my app"
-    CLI->>LLM: Send prompt + file context
-    LLM->>CLI: Request to read index.html
-    CLI->>OS: Read file content
-    OS->>CLI: Return content
-    CLI->>LLM: Provide file content
-    LLM->>CLI: Request to write new code & run 'npm test'
-    CLI->>OS: Write files & execute command
-    OS->>CLI: Result: Tests passed
-    CLI->>User: "Feature added and verified."
-```
+![claudeCode.jpg](claudeCode.jpg)
 
 ## Getting Started
 
@@ -48,7 +32,9 @@ Vite is the standard build tool for modern web development. While you could run 
 
 Suppose you want to start a new project. You can run:
 
-`claude "Create a new Vite project named 'my-portfolio' using React and TypeScript. Remove the default styling and create a simple homepage."`
+```sh
+claude "Create a new Vite project named 'my-portfolio' using React and TypeScript. Remove the default styling and create a simple homepage."
+```
 
 Claude will perform the following steps:
 - Execute `npm create vite@latest`.
@@ -58,6 +44,13 @@ Claude will perform the following steps:
 - Start a development server to ensure everything is working.
 
 By the time the agent finishes, you have a clean slate ready for development, without having to remember the specific flags for the Vite CLI.
+
+You can then run the new website and review the code.
+
+```sh
+cd my-portfolio
+npm run dev
+```
 
 ## Adding Features to an Existing Application
 
@@ -121,17 +114,11 @@ To get the most out of Claude Code, consider these strategies:
 
 ## Common Challenges and Solutions
 
-### Over-editing
-Sometimes Claude might try to refactor more than you asked for.
--   **Solution:** Use a `.claudignore` file (similar to `.gitignore`) to prevent the agent from reading or modifying sensitive files or large directories like `node_modules` and `dist`.
-
-### Token Limits and Cost
-Since Claude Code sends file context to the API, very large projects can consume "tokens" quickly, leading to higher costs if you are using a pay-as-you-go tier.
--   **Solution:** Keep your components modular and small. This helps the AI focus on only the relevant parts of the code without needing to ingest thousands of lines of unrelated logic.
-
-### Hallucinations in Commands
-Occasionally, Claude might try to run a terminal command that doesn't exist on your specific Operating System (e.g., using a Linux command on Windows).
--   **Solution:** If a command fails, Claude usually sees the error message in the terminal and corrects itself. If it gets stuck, you can explicitly tell it: "I am on Windows, please use PowerShell commands."
+| Challenge | Solution |
+| :--- | :--- |
+| **Over-editing:**<br/> Claude may refactor more than requested. | Use a `.claudignore` file (similar to `.gitignore`) to prevent the agent from reading or modifying sensitive files or large directories like `node_modules`. |
+| **Token Limits and Cost:**<br/> Large projects consume tokens quickly, increasing API costs. | Keep components small and modular to ensure the AI only ingests relevant logic rather than thousands of lines of unrelated code. |
+| **Command Hallucinations:**<br/> Claude might attempt terminal commands that are incompatible with your specific Operating System. | Claude usually self-corrects when it sees terminal errors, but you can also explicitly specify your OS (e.g., "I am on Windows, use PowerShell"). |
 
 ## Summary
 
