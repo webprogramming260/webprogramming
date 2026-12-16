@@ -3,8 +3,7 @@
   "links": {},
   "externalRefs": {
     "canvasCourseId": "37472",
-    "canvasScheduleFileId": "e73ee127-0c0b-4147-88c4-3d45ad2e3fbb",
-    "canvasMasteryAssignmentId": 1563455
+    "canvasScheduleFileId": "fd5b2d86-1944-4b0f-8489-a25a6d90fae5"
   },
   "schedule": {
     "id": "7db53081-d129-4698-8e24-8d449cfc9f3f",
@@ -49,7 +48,7 @@
     {
       "title": "Course info",
       "externalRefs": {
-        "canvasModuleId": 444038
+        "canvasModuleId": 444048
       },
       "topics": [
         {
@@ -61,7 +60,7 @@
             "ef2f9d20-99b5-4adc-ab98-3a6536234103"
           ],
           "externalRefs": {
-            "canvasPageId": 1765796
+            "canvasPageId": 1765797
           }
         },
         {
@@ -104,7 +103,7 @@
     {
       "title": "Development essentials",
       "externalRefs": {
-        "canvasModuleId": 444039
+        "canvasModuleId": 444049
       },
       "topics": [
         {
@@ -194,7 +193,7 @@
           ],
           "description": "",
           "externalRefs": {
-            "canvasAssignmentId": 1563444
+            "canvasAssignmentId": 1563456
           }
         },
         {
@@ -260,7 +259,7 @@
     {
       "title": "Web server setup",
       "externalRefs": {
-        "canvasModuleId": 444040
+        "canvasModuleId": 444050
       },
       "topics": [
         {
@@ -342,7 +341,7 @@
           ],
           "description": "",
           "externalRefs": {
-            "canvasAssignmentId": 1563445
+            "canvasAssignmentId": 1563457
           }
         }
       ]
@@ -350,7 +349,7 @@
     {
       "title": "HTML",
       "externalRefs": {
-        "canvasModuleId": 444041
+        "canvasModuleId": 444051
       },
       "topics": [
         {
@@ -438,7 +437,7 @@
           ],
           "description": "",
           "externalRefs": {
-            "canvasAssignmentId": 1563446
+            "canvasAssignmentId": 1563458
           }
         }
       ]
@@ -446,7 +445,7 @@
     {
       "title": "CSS",
       "externalRefs": {
-        "canvasModuleId": 444042
+        "canvasModuleId": 444052
       },
       "topics": [
         {
@@ -603,7 +602,7 @@
           ],
           "description": "",
           "externalRefs": {
-            "canvasAssignmentId": 1563447
+            "canvasAssignmentId": 1563459
           }
         }
       ]
@@ -611,7 +610,7 @@
     {
       "title": "JavaScript & Web frameworks",
       "externalRefs": {
-        "canvasModuleId": 444043
+        "canvasModuleId": 444053
       },
       "topics": [
         {
@@ -746,7 +745,7 @@
           ],
           "description": "",
           "externalRefs": {
-            "canvasAssignmentId": 1563448
+            "canvasAssignmentId": 1563460
           }
         },
         {
@@ -884,7 +883,7 @@
           ],
           "description": "",
           "externalRefs": {
-            "canvasAssignmentId": 1563449
+            "canvasAssignmentId": 1563461
           }
         },
         {
@@ -978,7 +977,7 @@
     {
       "title": "HTTP service",
       "externalRefs": {
-        "canvasModuleId": 444044
+        "canvasModuleId": 444054
       },
       "topics": [
         {
@@ -1164,7 +1163,7 @@
           ],
           "description": "",
           "externalRefs": {
-            "canvasAssignmentId": 1563450
+            "canvasAssignmentId": 1563462
           }
         }
       ]
@@ -1172,7 +1171,7 @@
     {
       "title": "Data and authentication services",
       "externalRefs": {
-        "canvasModuleId": 444045
+        "canvasModuleId": 444055
       },
       "topics": [
         {
@@ -1241,7 +1240,7 @@
           ],
           "description": "",
           "externalRefs": {
-            "canvasAssignmentId": 1563451
+            "canvasAssignmentId": 1563463
           }
         },
         {
@@ -1268,7 +1267,7 @@
     {
       "title": "WebSocket",
       "externalRefs": {
-        "canvasModuleId": 444046
+        "canvasModuleId": 444056
       },
       "topics": [
         {
@@ -1327,7 +1326,7 @@
           ],
           "description": "",
           "externalRefs": {
-            "canvasAssignmentId": 1563452
+            "canvasAssignmentId": 1563464
           }
         }
       ]
@@ -1378,7 +1377,7 @@
     {
       "title": "Assorted topics",
       "externalRefs": {
-        "canvasModuleId": 444047
+        "canvasModuleId": 444057
       },
       "topics": [
         {
@@ -1449,7 +1448,7 @@
           ],
           "description": "",
           "externalRefs": {
-            "canvasAssignmentId": 1563453
+            "canvasAssignmentId": 1563465
           }
         },
         {
@@ -1478,7 +1477,7 @@
           "state": "published",
           "description": "",
           "externalRefs": {
-            "canvasAssignmentId": 1563454
+            "canvasAssignmentId": 1563466
           }
         }
       ]
