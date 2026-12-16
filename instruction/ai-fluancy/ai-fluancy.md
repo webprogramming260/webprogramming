@@ -28,11 +28,11 @@ You are working on a web application and want to use an AI assistant to help you
 
 - [ ] "I'm getting a `TypeError: Cannot read property 'map' of undefined`. Can you explain what this error means and give me three hints on how to debug it?"
   Great job identifying a specific problem! However, this prompt is actually an example of **setting an interaction mode** (asking for hints) and **defining the audience** (asking for an explanation). To clarify your goal, you should provide the "big picture" of what you are trying to build before diving into the error itself.
-- [x] "I'm building a budget tracking app and I need to categorize expenses. My goal is to ensure that every transaction is linked to a specific user ID. How should I set up my data object?"
-  That's exactly right! This prompt follows the recommended pattern of starting with the "big picture" (a budget tracking app) and stating the high-level objective (linking transactions to user IDs) before asking for specific implementation details. This helps the AI provide a solution that fits your specific architectural needs.
+
 - [ ] "Please write a JavaScript regular expression that validates an email address and returns true if it matches a standard format."
   This is a very clear and specific request, which is helpful, but it skips the "big picture" context. This is more of a transactional request for a snippet. To align with the **clarifying your goal** technique, you should first explain the broader context of your project, such as "I am building a user registration page and need to ensure valid data entry."
-- [ ] "Look at this `header` component I wrote for my blog. Can you write a `footer` component that uses the same naming conventions and CSS classes?"
+- [x] "I'm building a budget tracking app and I need to categorize expenses. My goal is to ensure that every transaction is linked to a specific user ID. How should I set up my data object?"
+  That's exactly right! This prompt follows the recommended pattern of starting with the "big picture" (a budget tracking app) and stating the high-level objective (linking transactions to user IDs) before asking for specific implementation details. This helps the AI provide a solution that fits your specific architectural needs.- [ ] "Look at this `header` component I wrote for my blog. Can you write a `footer` component that uses the same naming conventions and CSS classes?"
   You are doing a great job of maintaining consistency in your project! However, this prompt is an example of **providing examples of what good looks like**. While useful, clarifying your goal involves explaining the broader purpose and functional requirements of the project before requesting specific code.
 ```
 
