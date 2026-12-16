@@ -214,6 +214,7 @@
           "type": "instruction",
           "path": "instruction/using-co-pilot/using-co-pilot.md",
           "id": "0258c50b-d93c-49a6-adbb-7a12e95639fc",
+          "state": "published",
           "description": "Discuss the functionality provided in Visual Studio Code for using AI with Co-pilot. Discuss how co-pilot works, tips for success, and examples of creating a web application using Vite, as well as adding features to an existing application."
         },
         {
@@ -221,6 +222,7 @@
           "type": "instruction",
           "path": "instruction/using-claude-code/using-claude-code.md",
           "id": "6c7a170d-111c-402c-b017-2c107b68d28b",
+          "state": "published",
           "description": "Discuss the functionality provided with Claude Code CLI for using AI. Discuss how Claude Code CLI works, tips for success, and examples of creating a web application using Vite, as well as adding features to an existing application."
         },
         {
@@ -268,6 +270,13 @@
           "interactions": [
             "eecac632-b04b-49a9-a0b6-3c3961cb3e58"
           ]
+        },
+        {
+          "title": "AI Fluancy",
+          "type": "instruction",
+          "path": "instruction/ai-fluancy/ai-fluancy.md",
+          "id": "bb379288-c057-4165-b19b-a7623a0668b9",
+          "description": ""
         }
       ]
     },
