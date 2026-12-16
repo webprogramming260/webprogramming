@@ -210,7 +210,7 @@
           "description": "Explain why you want to use AI to build web apps, how to get a copilot educational license, and how to use copilot to build a web app interactively in vscode"
         },
         {
-          "title": "AI Fluancy",
+          "title": "AI Fluency",
           "type": "instruction",
           "path": "instruction/ai-fluancy/ai-fluancy.md",
           "id": "bb379288-c057-4165-b19b-a7623a0668b9",
