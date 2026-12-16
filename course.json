@@ -169,6 +169,9 @@
           "path": "instruction/ai-fluancy/ai-fluancy.md",
           "id": "bb379288-c057-4165-b19b-a7623a0668b9",
           "state": "published",
+          "interactions": [
+            "a147b91f-6772-4eb7-93e5-ea06ba3a470d"
+          ],
           "description": ""
         },
         {
