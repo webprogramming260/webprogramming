@@ -2,11 +2,11 @@
 
 While tools like GitHub Copilot provide AI assistance directly within your text editor, **Claude Code** represents a shift toward agentic AI workflows. Claude Code is a command-line interface (CLI) tool developed by Anthropic that allows an AI agent to interact directly with your local development environment. Unlike a standard chatbot, it can see your file structure, read code, execute terminal commands, and perform complex refactoring tasks across multiple files autonomously.
 
-For a university student, Claude Code is particularly powerful because it bridges the gap between high-level architectural ideas and the granular execution of terminal commands and file management. It acts less like a spellchecker and more like a junior developer sitting at your keyboard.
+For a university student, Claude Code is particularly powerful because it bridges the gap between high-level architectural ideas and the granular execution of terminal commands and file management. It acts less like an editor tool and more like a peer developer sitting at your keyboard.
 
 ## How Claude Code Works
 
-Claude Code operates as a stateful agent. When you run the `claude` command in your terminal, the tool initializes a session where it gathers context about your current directory. It uses a specialized version of the Claude 3.5 Sonnet model optimized for coding tasks.
+Claude Code operates as a stateful agent. When you run the `claude` command in your terminal, the tool initializes a session where it gathers context about your current directory. It uses a specialized model and harness optimized for coding tasks.
 
 The core of its functionality lies in "tool use." When you give Claude a prompt, it doesn't just output text; it decides which tools it needs to use to accomplish the goal. These tools include:
 
@@ -75,6 +75,40 @@ Claude will:
 3.  Modify the config if necessary.
 4.  Write the logic for the toggle button.
 5.  Test the build to ensure no syntax errors were introduced.
+
+
+### The Claude Chrome Extension
+
+![claudeChromeExtension.png](claudeChromeExtension.png)
+
+While Claude Code is incredibly efficient at writing and running backend scripts or unit tests, web development often requires "eyes" on the browser to ensure the UI looks correct and the client-side logic is behaving as expected. Anthropic provides a **Claude DevTools extension for Chrome** that allows the CLI to interact directly with your running web application.
+
+When the extension is installed and active, Claude gains the ability to:
+- **Take Screenshots:** It can see if a button is misaligned or if a "Dark Mode" toggle actually changed the background color.
+- **Inspect the DOM:** It can look at the HTML structure to find why a CSS selector isn't working.
+- **Read Console Logs:** It can identify JavaScript runtime errors that don't appear in the terminal.
+- **Interact with the Page:** It can click buttons, type into forms, and navigate through your app to verify a user flow.
+
+To use this feature, you first install the extension from the Chrome Web Store. Once active, you can prompt Claude to perform visual checks. For example, after asking Claude to build the theme toggle mentioned in the previous section, you might follow up with:
+
+`"Open the browser, go to localhost:5173, and verify that the theme toggle correctly changes the background to dark when clicked."`
+
+Claude will then launch a controlled browser session (or connect to your existing one), perform the action, and report back. This "loop" is critical for university projects where a "passed" build in the terminal doesn't always mean a functional UI in the browser.
+
+```masteryls
+{"id":"6dc5dead-a8ef-49cd-84b4-6090fef358a7","title":"The Role of the Chrome Extension","type":"multiple-choice"}
+Why would a developer use the Claude Chrome extension in conjunction with the Claude Code CLI?
+
+- [ ] It is required to install Node.js and the Vite build tool.
+  Actually, the extension isn't related to the installation of Node.js or Vite; those are handled via the terminal. The extension focuses on the browser environment.
+- [ ] It allows the CLI to run Python scripts directly in the browser window.
+  That is incorrect. Browsers run JavaScript, and the extension is used to help Claude see and interact with the web UI, not to execute Python code.
+- [x] It provides the AI with visual context and the ability to debug client-side issues like console errors.
+  Correct! The extension acts as the AI's "eyes" and "ears" inside the browser, allowing it to see the rendered page and inspect errors that only occur on the client side.
+- [ ] It automatically deploys your application to a production server like AWS.
+  Deployment to production is a separate process. The extension is designed for local development and debugging within your browser.
+```
+
 
 ## Tips for Success
 
