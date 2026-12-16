@@ -158,52 +158,55 @@ To get started, follow these steps:
 
 Having a professional subscription ensures you have access to the latest models and features, such as GitHub Copilot Chat, which provides a more conversational interface for complex architectural questions.
 
-## Integrating Copilot into Visual Studio Code
-
-Once your license is active, you need to bring the AI into your development environment. Visual Studio Code (VS Code) is the primary editor for this course and has a first-class integration with Copilot.
-
-### Installation
-Open VS Code and navigate to the **Extensions** view (Ctrl+Shift+X or Cmd+Shift+X). Search for "GitHub Copilot" and install the extension. You will also want to install "GitHub Copilot Chat" for a more interactive experience. Once installed, you will be prompted to sign in to your GitHub account to authorize the extension.
+Once your license is active, you are ready to go. Visual Studio Code (VS Code) is the primary editor for this course and has a first-class integration with Copilot.
 
 ### Interactive Development Workflow
-Using Copilot is not about letting the AI write the app for you; it is an iterative conversation. The most effective way to use it is through a "Comment-to-Code" workflow.
+The most effective way to partner with Copilot is through a **Chat-driven workflow**, using Inline Chat and Copilot Edits to describe your intent and review changes in real-time.
 
-1.  **Write a Prompt:** Start by writing a comment in your code file describing what you want to achieve. For example: `// Create a function that fetches weather data from an API`.
-2.  **Evaluate Suggestions:** As you type, Copilot will suggest "ghost text" (grayed-out code). Press `Tab` to accept it or keep typing to ignore it.
-3.  **Refine via Chat:** If the suggestion isn't quite right, open the Copilot Chat sidebar or press `Cmd+I` (Mac) or `Ctrl+I` (Windows) to open the inline chat. You can give specific instructions like "Make this function use async/await" or "Add error handling to this block."
+1.  **Initiate Inline Chat:** Instead of writing comments and waiting, press `Cmd+I` (Mac) or `Ctrl+I` (Windows) directly in your code editor. This opens a prompt bar where you can describe exactly what you want to build (e.g., "Create a voice-to-text component using the Web Speech API").
+2.  **Reference Context:** Use the `#` symbol in the prompt bar to provide context. You can reference specific files, your entire codebase, or even terminal output (e.g., "Refactor `#App.js` to use the logic in `#speechHandler.js`"). This ensures the AI understands your project's specific architecture.
+3.  **Review the Diff:** Copilot will generate a "diff" view, highlighting exactly what lines will be added or changed. This allows you to audit the code before it is even committed to your file.
+4.  **Iterate in Place:** If the code isn't quite right, don't delete it. Simply type a follow-up instruction in the same chat bar, such as "Now wrap that in a try/catch block and add a loading state."
 
 ```mermaid
 graph TD
-    A[Define Goal in Comments] --> B[Generate AI Suggestion]
-    B --> C{Review Code}
-    C -- "Looks Good" --> D[Test & Integrate]
-    C -- "Needs Change" --> E[Use Copilot Chat to Refine]
+    A[Open Inline Chat Cmd/Ctrl + I] --> B[Describe Intent & Reference Context]
+    B --> C[Review Proposed Diff]
+    C -- "Accept" --> D[Test & Integrate]
+    C -- "Refine" --> E[Provide Follow-up Instructions]
     E --> B
     classDef default fill:#ffffff,stroke:#000000,color:#000000,stroke-width:1px;
 ```
+## Practical Example: Building a Feature
 
-## Practical Example: Building a Component
+Imagine you are building a feature for your startup application. You want to improve accessibility and speed by allowing users to place orders using their voice.
 
-Imagine you are building a feature for your "Simon" game or your startup application. You need a button that changes color when clicked. 
-
-Instead of searching for the syntax, you might type:
+Instead of searching for API documentation, you might type:
 
 ```sh
-Function to toggle the 'active' class on a button and play a sound
+Implement a voice-controlled ordering system using the Web Speech API that listens for a command and passes the transcript to a processOrder function.
 ```
 
 Copilot might suggest:
 ```javascript
-function handleButtonClick(event) {
-    const button = event.target;
-    button.classList.toggle('active');
-    const audio = new Audio('sounds/click.mp3');
-    audio.play();
+const recognition = new (window.SpeechRecognition || window.webkitSpeechRecognition)();
+
+function startVoiceOrder() {
+    recognition.start();
+    
+    recognition.onresult = (event) => {
+        const transcript = event.results[0][0].transcript;
+        console.log('Order received:', transcript);
+        processOrder(transcript);
+    };
+
+    recognition.onerror = (err) => {
+        console.error('Speech recognition error:', err);
+    };
 }
 ```
 
-At this point, your job as the developer is to verify: Does the `sounds/click.mp3` file exist? Is `event.target` the correct element in this context? The AI provides the foundation, but you provide the validation.
-
+At this point, your job as the developer is to verify: Does the user's browser support `SpeechRecognition`? Have you handled the necessary permissions for microphone access? The AI provides the technical scaffolding for the feature, but you provide the architectural validation and user experience considerations.
 ## Common Challenges and Solutions
 
 While AI is powerful, it is not infallible. Students often encounter these common hurdles:
