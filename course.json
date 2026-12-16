@@ -188,6 +188,9 @@
           "path": "instruction/using-claude-code/using-claude-code.md",
           "id": "6c7a170d-111c-402c-b017-2c107b68d28b",
           "state": "published",
+          "interactions": [
+            "6dc5dead-a8ef-49cd-84b4-6090fef358a7"
+          ],
           "description": "Discuss the functionality provided with Claude Code CLI for using AI. Discuss how Claude Code CLI works, tips for success, and examples of creating a web application using Vite, as well as adding features to an existing application."
         },
         {
