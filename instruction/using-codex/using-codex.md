@@ -1,0 +1,96 @@
+# Using Codex
+
+While integrated development environment (IDE) extensions like GitHub Copilot provide a seamless "autocomplete" experience, there is an increasing shift toward using AI directly within the terminal. This allows for an "agentic" workflow where the AI does not just suggest code, but can actually execute commands, read your entire file structure, and perform complex refactoring tasks across multiple files. This topic explores the use of command-line interface (CLI) tools powered by high-capacity models like OpenAI's Codex and Anthropic's Claude to build and evolve web applications.
+
+### The Shift to Agentic CLIs
+
+In previous sections, we looked at how Copilot assists you while you type. However, a CLI-based AI tool functions more like a pair programmer sitting at your terminal. Instead of you creating a file and waiting for a suggestion, you might tell the CLI, "Initialize a new Vite project, install Tailwind CSS, and create a responsive navigation bar." The AI then executes the necessary `npm` commands, creates the directories, and writes the boilerplate code for you.
+
+OpenAI's Codex was the foundational model that proved AI could understand and generate code at scale. While Codex itself is a model accessible via API, it paved the way for dedicated CLI tools. These tools allow you to bypass the web interface and interact with the model using the context of your current working directory.
+
+### Claude Code CLI
+
+Claude Code is a high-functioning agentic CLI tool developed by Anthropic. It represents a significant step forward from basic code completion. Because it runs in your terminal, it has "permissioned" access to your filesystem and shell. This allows it to perform tasks that a standard IDE plugin might struggle with, such as running tests and fixing the code based on the error output.
+
+#### How Claude Code Works
+
+Claude Code operates on a loop of observation and action. When you provide a prompt, the tool:
+1. **Analyzes the Request**: It determines what files it needs to read to understand your current project structure.
+2. **Explores the Environment**: It can run commands like `ls` or `cat` to inspect your code.
+3. **Proposes and Executes Changes**: It writes code to files or runs commands like `npm install`.
+4. **Validates**: It can run your build scripts or test suites to ensure the changes didn't break the application.
+
+```mermaid
+%%{init: { 'theme': 'neutral', 'themeVariables': { 'mainBkg': '#ffffff', 'lineColor': '#000000', 'primaryTextColor': '#000000', 'actorBorder': '#000000', 'participantBorder': '#000000', 'noteBorderColor': '#000000' } }}%%
+sequenceDiagram
+    participant User
+    participant CLI as Claude Code CLI
+    participant FS as Filesystem/Shell
+    User->>CLI: "Add a Login component"
+    CLI->>FS: List files and read main.jsx
+    FS-->>CLI: File contents
+    CLI->>FS: Create Login.jsx & update routes
+    CLI->>FS: Run npm run build
+    FS-->>CLI: Build successful
+    CLI-->>User: "Login component added and verified."
+```
+
+### Creating a Web Application with Vite
+
+Using a CLI tool to bootstrap a project is often faster than following manual setup guides. When using an AI CLI, you can combine the project initialization with specific architectural requirements.
+
+To create a new application using Vite, you might enter a command like:
+`claude "Create a new Vite project named 'weather-app' using React and TypeScript. Add Lucide icons and install Vitest for testing."`
+
+The CLI will:
+1. Run `npm create vite@latest`.
+2. Select the React and TypeScript templates.
+3. Execute `npm install`.
+4. Create the configuration files for `vitest`.
+
+This removes the cognitive load of remembering specific flags or configuration syntax, allowing you to focus on the application logic.
+
+### Adding Features to Existing Applications
+
+The true power of an agentic CLI is seen when modifying existing codebases. Because the CLI can read your entire project, it understands how different components interact.
+
+Suppose you have an existing Simon game application and you want to add a high-score feature that persists in `localStorage`. You could prompt the CLI:
+`"Analyze my current game logic in Game.jsx and add a high-score system. The high score should persist in local storage and display at the top of the screen. Style it to match the existing CSS."`
+
+The AI will:
+1. Read `Game.jsx` to find the state where the score is managed.
+2. Identify the `useEffect` hook or game-over function where the score should be saved.
+3. Edit the JSX to include the new UI elements.
+4. Update the CSS files if necessary to ensure visual consistency.
+
+### Tips for Success
+
+To get the most out of tools like Claude Code and OpenAI-powered CLIs, keep the following strategies in mind:
+
+*   **Be Specific with Scope**: If you want the AI to only look at a specific folder, tell it. This reduces "token" usage (cost) and prevents the AI from getting distracted by irrelevant files like `node_modules`.
+*   **Review Before Execution**: Most agentic CLIs will ask for permission before running a "write" command or an "execute" command. Always review the summary of what the AI intends to do.
+*   **Incremental Changes**: Instead of asking the AI to "Build an entire social media site," ask it to "Build the user profile card," then "Connect the card to the API," and so on. Small, verifiable steps lead to fewer bugs.
+*   **Provide Context**: If your app uses a specific library like `Bootstrap` or `Tailwind`, mention that in your initial prompt so the AI doesn't suggest code using a different framework.
+
+### Common Challenges and Solutions
+
+**The "Hallucination" of Dependencies**
+Sometimes the AI will attempt to use a library that isn't installed or doesn't exist.
+*   *Solution*: Always run your installation command (e.g., `npm install`) after the AI adds new imports, or explicitly tell the AI: "Use only the libraries already present in `package.json`."
+
+**State Conflicts**
+In complex React applications, the AI might suggest a state management change that conflicts with your existing architecture (e.g., trying to use `useContext` when you are using `Redux`).
+*   *Solution*: Briefly describe your tech stack in the prompt: "We are using Redux for state; please add the new user action to the user slice."
+
+**Security and Permissions**
+Giving an AI access to your terminal can be risky if you are working with sensitive environment variables.
+*   *Solution*: Ensure your `.env` files are included in your `.gitignore`. Most modern AI CLIs are designed to respect `.gitignore` rules and will not read those files unless explicitly forced.
+
+### Summary
+
+Using agentic CLIs like Claude Code or OpenAI-driven tools represents the next evolution in web development. By moving the AI interaction into the terminal, you gain a partner capable of executing the mundane tasks of project setup, dependency management, and multi-file refactoring. While these tools are powerful, they require a discerning developer to guide them through specific prompts and to verify that the generated code aligns with project goals and security best practices. As you progress through the "Development Essentials" module, consider how these CLI tools can speed up your "Startup application" workflow compared to traditional manual coding.
+
+### External Resources
+*   [Vite Documentation](https://vitejs.dev/guide/)
+*   [Anthropic Claude Code Documentation](https://docs.anthropic.com/claude/docs/claude-code)
+*   [OpenAI API Reference](https://platform.openai.com/docs/api-reference)
