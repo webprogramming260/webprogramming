@@ -148,18 +148,6 @@
           "description": ""
         },
         {
-          "title": "GitHub",
-          "type": "instruction",
-          "path": "instruction/essentials/gitHub/gitHub.md",
-          "id": "d77e713c-1ffa-4982-a26b-cc8d5817f05a",
-          "state": "published",
-          "interactions": [
-            "4134acb2-3190-49b2-a22f-c31c1d9b51c2",
-            "eb260e82-1162-494d-9d9c-21ed68b68d16"
-          ],
-          "description": ""
-        },
-        {
           "title": "GitHub Pages",
           "type": "instruction",
           "path": "instruction/github-pages/github-pages.md",
@@ -263,6 +251,18 @@
           "interactions": [
             "39686cd9-b760-4b3a-a26d-5bd89b55f2fa"
           ]
+        },
+        {
+          "title": "GitHub",
+          "type": "instruction",
+          "path": "instruction/essentials/gitHub/gitHub.md",
+          "id": "d77e713c-1ffa-4982-a26b-cc8d5817f05a",
+          "state": "published",
+          "interactions": [
+            "4134acb2-3190-49b2-a22f-c31c1d9b51c2",
+            "eb260e82-1162-494d-9d9c-21ed68b68d16"
+          ],
+          "description": ""
         },
         {
           "title": "Let's play Simon",
