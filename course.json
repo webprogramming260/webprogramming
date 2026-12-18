@@ -198,6 +198,7 @@
           "type": "instruction",
           "path": "instruction/using-codex/using-codex.md",
           "id": "0adea7f7-ab2f-4702-8c1b-595baf7103f1",
+          "state": "published",
           "description": "Discuss the functionality provided with OpenAI's Codex CLI for using AI. Discuss how Claude Code CLI works, tips for success, and examples of creating a web application using Vite, as well as adding features to an existing application."
         },
         {
@@ -471,7 +472,8 @@
           "id": "bcb184b3-7d76-4313-b701-8f6172725344",
           "state": "published",
           "interactions": [
-            "6c137756-4306-431c-bec8-bc44706cff71"
+            "6c137756-4306-431c-bec8-bc44706cff71",
+            "809b7160-c0d5-4463-ac07-f167a8d7c448"
           ],
           "description": "",
           "externalRefs": {
