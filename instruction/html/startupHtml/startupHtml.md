@@ -109,6 +109,21 @@ _Example: https://github.com/myaccount/startup_
 ```       
 
 
+```masteryls
+{"id":"809b7160-c0d5-4463-ac07-f167a8d7c448", "title":"HTML understanding", "type":"github-questions", "questionCount":5, "maxAttempts":1, "syncGrade":false, "autoGrade":false, "gradingCriteria":"- Find the section for HTML deliverable in README.md. This should contain a list of items. These indicate the functionality the learner created in this codebase for this deliverable. All questions should only focus on the functionality referenced in these items.\n- Questions must only focus on evaluating their understand of HTML based upon the code they wrote.\n- Specifically look for questions that demonstrate important concepts for masterying HTML."}
+
+Now that you have submitted your HTML deliverable, it is time to evaluate your knowledge of HTML based upon the work that you did.
+
+Your code will be analyzed and you will be asked to explain different parts of your work. You will only get **one attempt** and so make sure you fully understand your code before you execute this interaction. This interaction must be completed before you submission will be graded.
+
+**You may not use AI or any external help when answering these questions**.
+
+As before, provide the URL for your startup repository.
+
+_Example: https://github.com/myaccount/startup_
+```
+
+
 
 ## Go celebrate
 
