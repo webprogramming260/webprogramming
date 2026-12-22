@@ -9,7 +9,7 @@ In this instruction, we will explore the strategic advantages of using AI in you
 
 ![aiAdvantages.jpg](aiAdvantages.jpg)
 
-Modern web development involves a massive ecosystem of languages (HTML, CSS, JavaScript), frameworks, and cloud services. For a beginner, the sheer volume of syntax and configuration can be overwhelming. AI tools like GitHub Copilot serve as an "always-on" mentor that understands the context of your project.
+Modern web development involves a massive ecosystem of languages (HTML, CSS, JavaScript), frameworks, and cloud services. For a beginner, the sheer volume of syntax and configuration can be overwhelming. AI tools like Claude, Codex, or Copilot serve as an "always-on" mentor that understands the context of your project.
 
 Using AI provides several distinct advantages:
 
@@ -46,7 +46,7 @@ Before we begin discussing how to use AI to build a web application, let's revie
 
 ## The Partner Mindset: Mastering AI not being replaced by AI
 
-Using an AI assistant like GitHub Copilot to build web applications is like having a senior developer sitting next to you 24/7. However, there is a fundamental difference between **delegating** your work and **collaborating** on it. In this course, we operate under the `Partner` level AI policy. This means that while the AI can write lines of code, you remain the "Architect of Record". If you allow the AI to do the thinking for you, you aren't just skipping the work; you are skipping the neuroplasticity required to actually become a developer.
+Using AI to build web applications is like having a senior developer sitting next to you 24/7. However, there is a fundamental difference between **delegating** your work and **collaborating** on it. In this course, we operate under the `Partner` level AI policy. This means that while the AI can write lines of code, you remain the "Architect of Record". If you allow the AI to do the thinking for you, you aren't just skipping the work; you are skipping the neuroplasticity required to actually become a developer.
 
 The goal is to use AI to maximize your value, not to replace it. Think of AI as a power tool: it can help you build a house faster, but you still need to understand structural integrity, blueprints, and local building codes. If the house falls down, you cannot blame the power saw.
 
@@ -58,21 +58,21 @@ To succeed, you must maintain a constant feedback loop with the AI. You should n
 
 ### Prompting for Understanding vs. Prompting for Completion
 
-The way you interact with VS Code and Copilot determines whether you are learning or just copying. Effective "Partner" level prompting focuses on the *how* and *why* rather than just the *what*.
+The way you interact with AI determines whether you are learning or just copying. Effective "Partner" level prompting focuses on the *how* and *why* rather than just the *what*.
 
 **Bad Prompting (Delegation):**
 > "Write the code for a login page with a username and password field."
->
+
 > **Result**: *You get a block of code you might not understand, and you learn nothing about form handling or validation.*
 
 **Good Prompting (Reviewer and Partnership):**
 > "I need to create a login form. Can you walk me through the steps of setting up a controlled component in React for the username and password fields? Please explain how the `onChange` handler updates the state."
->
+
 > **Result**: *You get the code, but you also get a tutorial on React state management.*
 
 ### Ownership and Accountability
 
-According to our AI policy, you must be able to explain every line of code you submit. If you use Copilot to generate a complex regular expression or a recursive function, you are responsible for its logic.
+According to our AI policy, you must be able to explain every line of code you submit. If you use AI to generate a complex regular expression or a recursive function, you are responsible for its logic.
 
 > [!IMPORTANT]
 > Simple rule of thumb: If you **Can't explain** it, **don't submit** it.
@@ -118,43 +118,6 @@ Under the 'Partner' level AI policy, which of the following scenarios is conside
 
   Reread the *Ownership and Accountability* section.
 ```
-
-## Securing Your GitHub Copilot Subscription
-
-> [!NOTE]
->
-> There is no requirement for you to use GitHub Copilot for this course. You can chose to use any AI provider, or none at all as you desire.
-
-To use GitHub Copilot, you will need to purchase a subscription through your personal GitHub account. This provides you with a professional-grade AI coding assistant that integrates directly into your development environment.
-
-To get started, follow these steps:
-
-1.  **Access Billing Settings:** Sign in to your GitHub account and navigate to your **Settings**.
-2.  **Navigate to Copilot:** In the left-hand sidebar, under the "Code, planning, and automation" section, click on **Copilot**.
-3.  **Choose a Plan:** Click the button to set up a subscription. You can typically choose between a monthly or yearly billing cycle.
-4.  **Complete Purchase:** Follow the prompts to provide your payment information and authorize the service.
-
-Having a professional subscription ensures you have access to the latest models and features, such as GitHub Copilot Chat, which provides a more conversational interface for complex architectural questions.
-
-Once your license is active, you are ready to go. Visual Studio Code (VS Code) is the primary editor for this course and has a first-class integration with Copilot.
-
-### Interactive Development Workflow
-The most effective way to partner with Copilot is through a **Chat-driven workflow**, using Inline Chat and Copilot Edits to describe your intent and review changes in real-time.
-
-1.  **Initiate Inline Chat:** Instead of writing comments and waiting, press `Cmd+I` (Mac) or `Ctrl+I` (Windows) directly in your code editor. This opens a prompt bar where you can describe exactly what you want to build (e.g., "Create a voice-to-text component using the Web Speech API").
-2.  **Reference Context:** Use the `#` symbol in the prompt bar to provide context. You can reference specific files, your entire codebase, or even terminal output (e.g., "Refactor `#App.js` to use the logic in `#speechHandler.js`"). This ensures the AI understands your project's specific architecture.
-3.  **Review the Diff:** Copilot will generate a "diff" view, highlighting exactly what lines will be added or changed. This allows you to audit the code before it is even committed to your file.
-4.  **Iterate in Place:** If the code isn't quite right, don't delete it. Simply type a follow-up instruction in the same chat bar, such as "Now wrap that in a try/catch block and add a loading state."
-
-```mermaid
-graph TD
-    A[Open Inline Chat Cmd/Ctrl + I] --> B[Describe Intent & Reference Context]
-    B --> C[Review Proposed Diff]
-    C -- "Accept" --> D[Test & Integrate]
-    C -- "Refine" --> E[Provide Follow-up Instructions]
-    E --> B
-    classDef default fill:#ffffff,stroke:#000000,color:#000000,stroke-width:1px;
-```
 ## Practical Example: Building a Feature
 
 Imagine you are building a feature for your startup application. You want to improve accessibility and speed by allowing users to place orders using their voice.
@@ -165,7 +128,7 @@ Instead of searching for API documentation, you might type:
 Implement a voice-controlled ordering system using the Web Speech API that listens for a command and passes the transcript to a processOrder function.
 ```
 
-Copilot might suggest:
+I might suggest:
 ```javascript
 const recognition = new (window.SpeechRecognition || window.webkitSpeechRecognition)();
 
@@ -189,18 +152,11 @@ At this point, your job as the developer is to verify: Does the user's browser s
 
 While AI is powerful, it is not infallible. Students often encounter these common hurdles:
 
-*   **Hallucinations:** AI may suggest libraries that don't exist or use deprecated syntax. 
-    
-    *Solution:* Always test the code immediately. If it doesn't work, ask the AI, "Is this using the most recent version of the API?"
-*   **Over-reliance:** It is tempting to `Tab` through an entire file without reading the code.
-    
-    *Solution:* Make it a rule to explain every line of AI-generated code to yourself. If you don't understand what a line does, ask the AI: "Explain this specific line of code to me."
-*   **Context Blindness:** Sometimes the AI forgets the structure of your other files.
-    
-    *Solution:* Keep relevant files open in your VS Code tabs. Copilot uses open tabs to understand the context of your project.
-
+| Challenge | Description | Solution |
+| :--- | :--- | :--- |
+| **Hallucinations** | AI may suggest libraries that don't exist or use deprecated syntax. | Always test the code immediately. If it doesn't work, ask the AI, "Is this using the most recent version of the API?" |
+| **Over-reliance** | It is tempting to `Tab` through an entire file without reading the code. | Make it a rule to explain every line of AI-generated code to yourself. If you don't understand what a line does, ask the AI: "Explain this specific line of code to me." |
+| **Context Blindness** | AI doesn't know what is in your head. | Provide the context you would need to solve the problem so that AI doesn't invent necessary missing details. |
 ## Summary
 
-Partnering with AI is a core competency for modern web developers. By utilizing GitHub Copilot within VS Code, you can bridge the gap between a conceptual idea and a working prototype much faster. However, the AI is a "Co-pilot," not the "Pilot." You remain responsible for the logic, security, and maintenance of your code. Use the GitHub Student Developer Pack to your advantage, engage with the AI interactively, and always maintain a critical eye toward the code it generates.
-
-For further reading on effective prompting, check out the [GitHub Copilot Documentation](https://docs.github.com/en/copilot).
+Partnering with AI is a core competency for modern web developers. By utilizing AI, you can bridge the gap between a conceptual idea and a working prototype much faster. However, learning to use AI as a partner, not a replacement, is critical to your skill development. You remain responsible for the logic, security, and maintenance of your code.
