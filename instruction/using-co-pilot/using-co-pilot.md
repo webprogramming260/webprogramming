@@ -2,7 +2,7 @@
 
 Following our initial demonstration of web development workflows, it is time to master one of the most transformative tools in a modern programmer's toolkit: GitHub Copilot. In this course, we treat AI not as a replacement for your logic, but as an advanced "pair programmer" that resides within your editor. GitHub Copilot uses machine learning to suggest code in real-time, helping you navigate the syntax of HTML, CSS, and JavaScript so you can focus on the architectural design of your applications.
 
-### How Co-pilot Works
+## How Co-pilot Works
 
 GitHub Copilot is powered by large language models (LLMs) trained on billions of lines of public code. When you use it within Visual Studio Code, it doesn't just guess what comes next based on a single line; it analyzes the "context" of your entire workspace.
 
@@ -12,13 +12,36 @@ The following diagram illustrates how Copilot processes your request to generate
 
 When you type, the extension sends a "prompt" to the Copilot service. This prompt includes not just the line you are on, but also relevant snippets from other open files in your editor. This allows Copilot to understand your naming conventions, the libraries you are using (like React or Vue), and the overall structure of your project.
 
-### Interface Essentials in VS Code
 
-There are three primary ways to interact with Copilot while building your web applications:
+## Securing Your GitHub Copilot Subscription
 
-1.  **Ghost Text (Inline Suggestions):** As you type, you will see grayed-out text appearing ahead of your cursor. Pressing `Tab` accepts the suggestion. This is ideal for repetitive tasks, such as creating a standard CSS flexbox container or a routine JavaScript loop.
-2.  **Inline Chat (`Cmd+I` on macOS / `Ctrl+I` on Windows):** This opens a small text box directly in your code editor. You can ask it to generate a specific function or refactor a block of code. It is the fastest way to generate boilerplate code without leaving your file.
-3.  **Copilot Chat Sidebar:** Accessed via the chat icon in the Activity Bar, this provides a ChatGPT-like interface. This is best for high-level questions, such as "How do I structure a Vite project?" or "Explain why this `async` function is failing."
+> [!NOTE]
+>
+> There is no requirement for you to use GitHub Copilot for this course. You can choose to use any AI provider, or none at all as you desire.
+>
+> As a student, you may be **eligible for a free subscription** through the GitHub Student Developer Pack.
+
+### Purchasing a subscription
+
+To purchase a subscription through your personal GitHub account, follow these steps:
+
+1.  **Access Billing Settings:** Sign in to your GitHub account and navigate to your **Settings**.
+2.  **Navigate to Copilot:** In the left-hand sidebar, under the "Code, planning, and automation" section, click on **Copilot**.
+3.  **Choose a Plan:** Click the button to set up a subscription. You can typically choose between a monthly or yearly billing cycle.
+4.  **Complete Purchase:** Follow the prompts to provide your payment information and authorize the service.
+
+Having a professional subscription ensures you have access to the latest models and features, such as GitHub Copilot Chat, which provides a more conversational interface for complex architectural questions.
+
+Once your license is active, you are ready to go. Visual Studio Code (VS Code) is the primary editor for this course and has a first-class integration with Copilot.
+
+
+## Interface Essentials in VS Code
+The most effective way to partner with Copilot is through a **Chat-driven workflow**, using Inline Chat and Copilot Edits to describe your intent and review changes in real-time.
+
+1.  **Initiate Inline Chat:** Instead of writing comments and waiting, press `Cmd+I` (Mac) or `Ctrl+I` (Windows) directly in your code editor. This opens a prompt bar where you can describe exactly what you want to build (e.g., "Create a voice-to-text component using the Web Speech API").
+2.  **Reference Context:** Use the `#` symbol in the prompt bar to provide context. You can reference specific files, your entire codebase, or even terminal output (e.g., "Refactor `#App.js` to use the logic in `#speechHandler.js`"). This ensures the AI understands your project's specific architecture.
+3.  **Review the Diff:** Copilot will generate a "diff" view, highlighting exactly what lines will be added or changed. This allows you to audit the code before it is even committed to your file.
+4.  **Iterate in Place:** If the code isn't quite right, don't delete it. Simply type a follow-up instruction in the same chat bar, such as "Now wrap that in a try/catch block and add a loading state."
 
 ### Strategies for Success
 
@@ -52,7 +75,7 @@ Instead of hunting through documentation for CSS variables, you can:
 
 Because Copilot has "read" your file, it will likely use the correct ID names and existing variable formats without you needing to type them out manually.
 
-### Common Challenges and Solutions
+## Common Challenges and Solutions
 
 | Challenge | Solution |
 | :--- | :--- |
@@ -61,7 +84,7 @@ Because Copilot has "read" your file, it will likely use the correct ID names an
 | **Missing Context** | If suggestions are irrelevant, ensure the files you are referencing are open in visible tabs. Use the `#file` tag in Copilot Chat to point to specific files. |
 | **Logic Errors** | AI can struggle with complex math or edge cases. Always write unit tests. You can even ask Copilot: `"/tests Generate Vitest cases for this function."` |
 
-### Summary
+## Summary
 
 GitHub Copilot is a powerful extension of your own programming knowledge. By providing context through open files and descriptive comments, you can use it to generate boilerplate, refactor complex logic, and quickly build applications with tools like Vite. However, as a developer in CS 260, your role is to remain the primary architect. Use Copilot to handle the "syntax heavy lifting," but always verify the logic to ensure your application is performant, secure, and maintainable.
 
