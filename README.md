@@ -1,6 +1,4 @@
-![byu](byuLogo.png)
-
-# BYU **Web Programming** `cs260`
+# BYU CS 260 – **Web Programming**
 
 ![cover](instruction/webprogrammingcover.jpg)
 
