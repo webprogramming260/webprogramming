@@ -183,6 +183,14 @@
           "description": "Discuss the functionality provided in Visual Studio Code for using AI with Co-pilot. Discuss how co-pilot works, tips for success, and examples of creating a web application using Vite, as well as adding features to an existing application."
         },
         {
+          "title": "Using Codex",
+          "type": "instruction",
+          "path": "instruction/using-codex/using-codex.md",
+          "id": "0adea7f7-ab2f-4702-8c1b-595baf7103f1",
+          "state": "published",
+          "description": "Discuss the functionality provided with OpenAI's Codex CLI for using AI. Discuss how Claude Code CLI works, tips for success, and examples of creating a web application using Vite, as well as adding features to an existing application."
+        },
+        {
           "title": "Using Claude Code",
           "type": "instruction",
           "path": "instruction/using-claude-code/using-claude-code.md",
@@ -192,14 +200,6 @@
             "6dc5dead-a8ef-49cd-84b4-6090fef358a7"
           ],
           "description": "Discuss the functionality provided with Claude Code CLI for using AI. Discuss how Claude Code CLI works, tips for success, and examples of creating a web application using Vite, as well as adding features to an existing application."
-        },
-        {
-          "title": "Using Codex",
-          "type": "instruction",
-          "path": "instruction/using-codex/using-codex.md",
-          "id": "0adea7f7-ab2f-4702-8c1b-595baf7103f1",
-          "state": "published",
-          "description": "Discuss the functionality provided with OpenAI's Codex CLI for using AI. Discuss how Claude Code CLI works, tips for success, and examples of creating a web application using Vite, as well as adding features to an existing application."
         },
         {
           "title": "AWS account",
